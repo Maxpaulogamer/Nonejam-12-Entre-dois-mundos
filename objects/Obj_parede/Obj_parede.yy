@@ -1,11 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"Obj_raspadeparede",
+  "%Name":"Obj_parede",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Obj_p1","path":"objects/Obj_p1/Obj_p1.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Obj_raspadeparede",
+  "name":"Obj_parede",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"Sprite_raspadeparede",
-    "path":"sprites/Sprite_raspadeparede/Sprite_raspadeparede.yy",
+    "name":"Sprite_parede",
+    "path":"sprites/Sprite_parede/Sprite_parede.yy",
   },
   "spriteMaskId":null,
   "visible":true,
