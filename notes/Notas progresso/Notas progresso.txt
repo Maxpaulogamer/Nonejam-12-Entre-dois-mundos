@@ -1,0 +1,5 @@
+21/02:
+
+1-Personagem que se move
+2-Troca de personagem
+3-Mecanicas dos personagens
