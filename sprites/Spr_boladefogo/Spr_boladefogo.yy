@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Sprites",
-    "path":"folders/Sprites.yy",
+    "name":"group2",
+    "path":"folders/Sprites/group2.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

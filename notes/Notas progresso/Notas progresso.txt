@@ -1,5 +1,11 @@
 21/02:
 
-1-Personagem que se move
-2-Troca de personagem
-3-Mecanicas dos personagens
+Fazer:
+obstaculos
+mudar de sala
+
+
+Problemas:
+fazer ele virar primeiro tipo no pokemom
+a bola de fogo ir pra onde ele ta olhando
+
