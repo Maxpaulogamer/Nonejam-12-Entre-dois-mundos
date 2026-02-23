@@ -1,0 +1,1 @@
+Obj_p1.cuspirgelo = true;

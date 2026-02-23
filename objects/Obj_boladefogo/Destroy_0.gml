@@ -1,1 +1,1 @@
-Obj_p1.cuspir_fogo = true;
+Obj_p1.cuspirfogo = true;

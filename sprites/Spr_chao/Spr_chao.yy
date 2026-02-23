@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"group1",
-    "path":"folders/Sprites/group1.yy",
+    "name":"Obstaculos e objetivos",
+    "path":"folders/Sprites/Obstaculos e objetivos.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -13,8 +13,8 @@
   "name":"Obj_boladefogo",
   "overriddenProperties":[],
   "parent":{
-    "name":"group2",
-    "path":"folders/Objects/group2.yy",
+    "name":"Habilidades",
+    "path":"folders/Objects/Habilidades.yy",
   },
   "parentObjectId":null,
   "persistent":false,

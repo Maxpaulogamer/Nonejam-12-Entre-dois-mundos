@@ -1,5 +1,5 @@
-if (posso_trocar == false)
-posso_trocar = false;
+if (possotrocar == false)
+possotrocar = false;
 
 if (Obj_bloco.sprite_index == Spr_blocoazul)
 {

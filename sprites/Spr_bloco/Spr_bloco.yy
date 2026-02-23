@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"group1",
-    "path":"folders/Sprites/group1.yy",
+    "name":"Obstaculos e objetivos",
+    "path":"folders/Sprites/Obstaculos e objetivos.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

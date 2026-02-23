@@ -1,15 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"Obj_chave",
+  "%Name":"Obj_buraco",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Obj_p1","path":"objects/Obj_p1/Obj_p1.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Obj_blocodegelo","path":"objects/Obj_blocodegelo/Obj_blocodegelo.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"Obj_chave",
+  "name":"Obj_buraco",
   "overriddenProperties":[],
   "parent":{
-    "name":"group2",
-    "path":"folders/Objects/group2.yy",
+    "name":"Obstaculos e objetivos",
+    "path":"folders/Objects/Obstaculos e objetivos.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Spr_chave",
-    "path":"sprites/Spr_chave/Spr_chave.yy",
+    "name":"Spr_buraco",
+    "path":"sprites/Spr_buraco/Spr_buraco.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -1,7 +1,19 @@
+//variavel variavel
 vel				= 0;
-velx			= 2;
-vely			= 2;
-posso_trocar	= true;
-cuspir_fogo		= true;
-direction		= 270;
+velx			= 16;
+vely			= 16;
+
+//variavel permissao
+possotrocar		= true;
+cuspirfogo		= true;
+cuspirgelo		= true;
+
+//variavel transformacao
+formadragao		= true;
+formapinguim	= false;
+
+
+//variavel nativa
+direction		= 180;
 image_speed		= 0;
+

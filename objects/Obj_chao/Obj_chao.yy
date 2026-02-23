@@ -6,8 +6,8 @@
   "name":"Obj_chao",
   "overriddenProperties":[],
   "parent":{
-    "name":"group1",
-    "path":"folders/Objects/group1.yy",
+    "name":"Obstaculos e objetivos",
+    "path":"folders/Objects/Obstaculos e objetivos.yy",
   },
   "parentObjectId":null,
   "persistent":false,

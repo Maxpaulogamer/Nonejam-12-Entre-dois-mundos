@@ -12,8 +12,8 @@
   "name":"Obj_inimigo",
   "overriddenProperties":[],
   "parent":{
-    "name":"group3",
-    "path":"folders/Objects/group3.yy",
+    "name":"Personagens",
+    "path":"folders/Objects/Personagens.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,11 +1,27 @@
 21/02:
 
+1% concluido
+
 Fazer:
-obstaculos
-mudar de sala
+
+obstaculos(que faltam)
+mudar de sala(nao sabo)
+sitemas de telas
+polimento
 
 
 Problemas:
+
 fazer ele virar primeiro tipo no pokemom
 a bola de fogo ir pra onde ele ta olhando
+bola de fogo quebra gelo e nao some
+
+
+
+Anotacoes:
+
+ta muito bosta
+ta muio feio
+ta muito desouvinte(nao tem som)
+
 
