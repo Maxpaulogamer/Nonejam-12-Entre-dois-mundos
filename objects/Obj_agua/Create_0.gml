@@ -1,0 +1,1 @@
+matar_agua = Obj_plataformagelo.matar_agua;
