@@ -9,8 +9,8 @@
   "name":"Obj_plataformagelo",
   "overriddenProperties":[],
   "parent":{
-    "name":"Obstaculos e objetivos",
-    "path":"folders/Objects/Obstaculos e objetivos.yy",
+    "name":"Mecânicas",
+    "path":"folders/Objects/Mecânicas.yy",
   },
   "parentObjectId":null,
   "persistent":false,

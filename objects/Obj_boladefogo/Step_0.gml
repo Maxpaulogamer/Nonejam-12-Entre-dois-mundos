@@ -1,22 +1,20 @@
 // pa direita
-if (Obj_p1.image_index == 2) 
+if (olha_direita == true) 
 {
-	x += vely;
+	x += velx;
 }
 //pa esquerda
-if (Obj_p1.image_index == 3) 
+if (olha_esquerda == true) 
 {
 	x -= velx;
 }
  //pa cima
-if (Obj_p1.image_index == 1) 
+if (olha_cima == true) 
 {
-	y -= velx;
+	y -= vely;
 }
  // pa baixo
-if (Obj_p1.image_index == 0)
+if (olha_baixo == true)
 {
 	y += vely;
 }
-direction	= Obj_p1.direction;
-image_angle = Obj_p1.direction;

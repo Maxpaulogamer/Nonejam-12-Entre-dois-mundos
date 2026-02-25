@@ -8,8 +8,8 @@
   "name":"Obj_msc",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Sons e musica",
+    "path":"folders/Objects/Sons e musica.yy",
   },
   "parentObjectId":null,
   "persistent":false,

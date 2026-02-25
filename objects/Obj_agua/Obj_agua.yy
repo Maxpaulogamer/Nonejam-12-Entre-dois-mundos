@@ -10,8 +10,8 @@
   "name":"Obj_agua",
   "overriddenProperties":[],
   "parent":{
-    "name":"Obstaculos e objetivos",
-    "path":"folders/Objects/Obstaculos e objetivos.yy",
+    "name":"Chao",
+    "path":"folders/Objects/Chao.yy",
   },
   "parentObjectId":null,
   "persistent":false,

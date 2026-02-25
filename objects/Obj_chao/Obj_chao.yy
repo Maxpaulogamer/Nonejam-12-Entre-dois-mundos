@@ -6,8 +6,8 @@
   "name":"Obj_chao",
   "overriddenProperties":[],
   "parent":{
-    "name":"Obstaculos e objetivos",
-    "path":"folders/Objects/Obstaculos e objetivos.yy",
+    "name":"Chao",
+    "path":"folders/Objects/Chao.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Spr_chao",
-    "path":"sprites/Spr_chao/Spr_chao.yy",
+    "name":"Spr_chaoverde",
+    "path":"sprites/Spr_chaoverde/Spr_chaoverde.yy",
   },
   "spriteMaskId":null,
   "visible":true,

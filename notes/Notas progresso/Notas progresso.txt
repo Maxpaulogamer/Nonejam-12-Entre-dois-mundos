@@ -1,6 +1,6 @@
 21/02:
 
-1% concluido
+20% concluido
 
 Fazer:
 
@@ -8,7 +8,7 @@ obstaculos(que faltam)
 mudar de sala(nao sabo)
 sitemas de telas
 polimento
-alavanca
+botao
 estatua de metal
 
 
@@ -16,15 +16,17 @@ estatua de metal
 Problemas:
 
 fazer ele virar primeiro tipo no pokemom
-a bola de fogo ir pra onde ele ta olhando
 ele em cima da plataforma de gelo e empurrando ao memso tempo
-bola de fogo atravessa empurravel
+bloco de gelo desalinhar
+ativar a plataforma alternada dentro dela
+nao cuspi gelo pra direita nem  pra esquerda nem pra cima
+caixa entar denda da caixa
 
 
 Anotacoes:
 
-ta muito bosta
+ta muito, mas muito bosta e bugado
 ta muio very very beatiful sexy e sensual o design grafico
-ta muito desouvinte(nao tem som)
-ta um pouco mais complexo
+ta muito desouvinte(nao tem som), paia
+ta um muito mais complexo(nao sabo nada)
 

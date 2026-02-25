@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Obstaculos e objetivos",
-    "path":"folders/Sprites/Obstaculos e objetivos.yy",
+    "name":"Mecânicas",
+    "path":"folders/Sprites/Mecânicas.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -7,6 +7,7 @@ vely			= 16;
 possotrocar		= true;
 cuspirfogo		= true;
 cuspirgelo		= true;
+jacolidiu		= false;
 
 //variavel transformacao
 formadragao		= true;

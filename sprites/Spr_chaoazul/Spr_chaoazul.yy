@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"Obstaculos e objetivos",
-    "path":"folders/Sprites/Obstaculos e objetivos.yy",
+    "name":"Chaos",
+    "path":"folders/Sprites/Chaos.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

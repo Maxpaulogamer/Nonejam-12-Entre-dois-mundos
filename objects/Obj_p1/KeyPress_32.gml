@@ -1,7 +1,7 @@
 //cuspindo fogo
 if (formadragao == true) 
 {
-	if (cuspirfogo == false) 
+	if (cuspirfogo == false)
 	{
 		
 	}
@@ -16,8 +16,10 @@ if (formadragao == true)
 		{
 			instance_create_layer(x, y, "Instances", Obj_boladefogo);
 			cuspirfogo = false;
+			
 		}
 		if (image_index == 2)
+		{
 			instance_create_layer(x, y, "Instances", Obj_boladefogo);
 			cuspirfogo = false;
 		}
@@ -26,6 +28,7 @@ if (formadragao == true)
 			instance_create_layer(x, y, "Instances", Obj_boladefogo);
 			cuspirfogo = false;
 		}	
+	}
 }
 //cuspindo gelo
 if (formapinguim == true)
@@ -58,5 +61,3 @@ if (formapinguim == true)
 		}	
 	}
 }
-
-

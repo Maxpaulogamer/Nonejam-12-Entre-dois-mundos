@@ -3,13 +3,14 @@
   "%Name":"Obj_blocoquebravel",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Obj_boladefogo","path":"objects/Obj_boladefogo/Obj_boladefogo.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Obj_buraco","path":"objects/Obj_buraco/Obj_buraco.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"Obj_blocoquebravel",
   "overriddenProperties":[],
   "parent":{
-    "name":"Obstaculos e objetivos",
-    "path":"folders/Objects/Obstaculos e objetivos.yy",
+    "name":"Mecânicas",
+    "path":"folders/Objects/Mecânicas.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,6 +1,5 @@
-
 if (sprite_index == Spr_buraco)
 {
-	instance_destroy(Obj_blocodegelo);
+	instance_destroy(other);
+	alarm[1] = 2;
 }
-sprite_index = Spr_buracos;
