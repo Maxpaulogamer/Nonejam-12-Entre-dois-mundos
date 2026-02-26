@@ -13,6 +13,8 @@ jacolidiu		= false;
 formadragao		= true;
 formapinguim	= false;
 
+//quantidades
+Chaves = 0;
 
 //variavel nativa
 direction		= 180;

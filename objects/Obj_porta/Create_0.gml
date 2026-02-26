@@ -1,0 +1,1 @@
+portaaberta = false;

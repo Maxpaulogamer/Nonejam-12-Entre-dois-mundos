@@ -46,17 +46,17 @@ if (formapinguim == true)
 		}
 		if (image_index == 1)
 		{
-			instance_create_layer(x, y, "Instances", Obj_blocodegelo);
+			instance_create_layer(x, y - 16, "Instances", Obj_blocodegelo);
 			cuspirgelo = false;
 		}
 		if (image_index == 2)
 		{
-			instance_create_layer(x, y, "Instances", Obj_blocodegelo);
+			instance_create_layer(x + 16, y, "Instances", Obj_blocodegelo);
 			cuspirgelo = false;
 		}
 		if (image_index == 3)
 		{		
-			instance_create_layer(x, y, "Instances", Obj_blocodegelo);
+			instance_create_layer(x - 16, y, "Instances", Obj_blocodegelo);
 			cuspirgelo = false;
 		}	
 	}

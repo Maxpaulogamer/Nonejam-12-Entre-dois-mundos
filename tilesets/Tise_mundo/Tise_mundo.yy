@@ -1,13 +1,13 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"Tise_mundofogo",
+  "%Name":"Tise_mundo",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
-  "name":"Tise_mundofogo",
+  "name":"Tise_mundo",
   "out_columns":40,
   "out_tilehborder":2,
   "out_tilevborder":2,
@@ -17,7 +17,10 @@
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
-  "spriteId":null,
+  "spriteId":{
+    "name":"Spr_tise_mundo",
+    "path":"sprites/Spr_tise_mundo/Spr_tise_mundo.yy",
+  },
   "spriteNoExport":false,
   "textureGroupId":{
     "name":"Default",
