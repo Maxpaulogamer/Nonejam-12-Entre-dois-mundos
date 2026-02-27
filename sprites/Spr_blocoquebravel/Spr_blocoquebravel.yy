@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Mecânicas",
-    "path":"folders/Sprites/Mecânicas.yy",
+    "name":"Blocos",
+    "path":"folders/Sprites/Mecânicas/Blocos.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -1,1 +1,1 @@
-sprite_index = Spr_buracos;
+sprite_index = Spr_buracoescorregadio;

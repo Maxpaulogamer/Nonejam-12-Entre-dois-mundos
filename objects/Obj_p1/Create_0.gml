@@ -4,7 +4,7 @@ velx			= 16;
 vely			= 16;
 
 //variavel permissao
-possotrocar		= true;
+possotrocar		= false;
 cuspirfogo		= true;
 cuspirgelo		= true;
 jacolidiu		= false;

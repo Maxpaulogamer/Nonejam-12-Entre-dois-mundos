@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Spr_escorregadio",
-    "path":"sprites/Spr_escorregadio/Spr_escorregadio.yy",
+    "name":"Spr_chaoescorregadio",
+    "path":"sprites/Spr_chaoescorregadio/Spr_chaoescorregadio.yy",
   },
   "spriteMaskId":null,
   "visible":true,

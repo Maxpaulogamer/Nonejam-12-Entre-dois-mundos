@@ -4,8 +4,7 @@ if (portaaberta == false)
 	{
 		Obj_p1.Chaves -= 1;
 		sprite_index = Spr_porta;
-		portaaberta = true;	
-		
+		portaaberta = true;		
 	}
 }
 if (portaaberta == true)

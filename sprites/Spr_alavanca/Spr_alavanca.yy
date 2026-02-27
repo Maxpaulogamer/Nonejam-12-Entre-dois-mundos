@@ -26,8 +26,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Mecânicas",
-    "path":"folders/Sprites/Mecânicas.yy",
+    "name":"Ativaveis",
+    "path":"folders/Sprites/Mecânicas/Ativaveis.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
