@@ -1,22 +1,27 @@
-if (place_meeting(x,y, Obj_p1))
+if (place_meeting(x, y, Obj_p1))
 {
-	if (possotrocar == true)
-	{
-		ativada = !ativada
-		image_index = ativada;
-		
-		if (Obj_bloco.sprite_index == Spr_blocoazul)
+    if (possotrocar == true)
+    {
+        ativada = !ativada;
+        image_index = ativada;
+
+        with (Obj_bloco)
         {
-            Obj_bloco.sprite_index = Spr_bloco;
-            Obj_bloco.solid = false;
+           Obj_p1.ativado = !ativado;
+
+            if (Obj_p1.ativado == true)
+            {
+                solid = true;
+                y -= 4;
+            }
+            else
+            {
+                solid = false;
+                y += 4;
+            }
         }
-        else
-        {
-            Obj_bloco.sprite_index = Spr_blocoazul;
-            Obj_bloco.solid = true;
-        }
-		
-		possotrocar = false;
-		alarm[0] = 60;
-	}
+
+        possotrocar = false;
+        alarm[0] = 60;
+    }
 }

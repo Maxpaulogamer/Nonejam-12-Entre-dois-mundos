@@ -18,7 +18,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Habilidades",
-    "path":"folders/Objects/Habilidades.yy",
+    "path":"folders/Objects/Chao/Habilidades.yy",
   },
   "parentObjectId":null,
   "persistent":false,

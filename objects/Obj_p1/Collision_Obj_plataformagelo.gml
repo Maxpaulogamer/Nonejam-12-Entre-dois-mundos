@@ -1,3 +1,3 @@
 x = other.x;
-y = other.y - 8;
+y = other.y;
 

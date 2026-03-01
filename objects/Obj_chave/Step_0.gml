@@ -27,5 +27,6 @@ if (seguir_player)
         x = lerp(x, alvox, 0.1);
         y = lerp(y, alvoy - 16, 0.1);
     }
+	if (Obj_p1.Chaves < 0) instance_destroy()
+	
 }
-show_debug_message(Obj_p1.Chaves);

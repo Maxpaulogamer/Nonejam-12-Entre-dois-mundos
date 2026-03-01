@@ -6,8 +6,9 @@ vely			= 16;
 //variavel permissao
 possotrocar		= false;
 cuspirfogo		= true;
-cuspirgelo		= true;
 jacolidiu		= false;
+mover_caixa		= true;
+cuspirgelo		= true;
 
 //variavel transformacao
 formadragao		= true;

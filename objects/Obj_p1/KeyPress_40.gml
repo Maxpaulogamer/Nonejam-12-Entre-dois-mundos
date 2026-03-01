@@ -6,5 +6,6 @@ if (jacolidiu == false)
 	{
 		y += vely;
 	}
+
 }
 
